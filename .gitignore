@@ -1,0 +1,11 @@
+# Virtual env & local stuff
+.venv/
+__pycache__/
+*.pyc
+.env
+# Data & logs
+data/
+logs/
+# OS/editor
+.DS_Store
+.vscode/

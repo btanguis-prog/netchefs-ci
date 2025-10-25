@@ -1,0 +1,5 @@
+AllRecipes https://www.allrecipes.com/sitemap.xml
+BonAppetit https://www.bonappetit.com/sitemap.xml
+SeriousEats https://www.seriouseats.com/sitemap.xml
+KingArthur https://www.kingarthurbaking.com/sitemap.xml
+Epicurious https://www.epicurious.com/sitemaps/recipes.xml
